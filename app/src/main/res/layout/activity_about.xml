@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/colorBackground"
+    android:fitsSystemWindows="true">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/colorPrimary"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/colorBackground">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp">
+
+                <ImageView
+                    android:id="@+id/imageProfile"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/profile_photo"
+                    android:scaleType="centerCrop"
+                    android:background="@color/colorPrimary"
+                    android:padding="2dp"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Full Name"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:textColor="@color/colorText"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:id="@+id/textName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NUR RADHIAH HUSNA BINTI MAT AKHIR"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorPrimary"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Student ID"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:textColor="@color/colorText"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:id="@+id/textStudentId"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2025179541"
+                android:textSize="16sp"
+                android:textColor="@color/colorText"
+                android:layout_gravity="center"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Course"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:textColor="@color/colorText"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:id="@+id/textCourse"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BACHELOR OF COMPUTER SCIENCE (HONS.) NETCENTRIC COMPUTING"
+                android:textSize="14sp"
+                android:textColor="@color/colorText"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/colorPrimary"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="© 2025 radhiah. All rights reserved."
+                android:textSize="12sp"
+                android:textColor="@color/colorText"
+                android:layout_gravity="center"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Application Website"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:textColor="@color/colorText"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:id="@+id/textUrl"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="https://github.com/Nurradhiah/ElectricityBillCalculatorProject.git"
+                android:textColor="#1565C0"
+                android:textSize="13sp"
+                android:autoLink="web"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/colorPrimary"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How to Use This App"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="@color/colorPrimary"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:text="1. Select the month from the dropdown menu.\n\n2. Enter the number of electricity units used (between 1 and 1000 kWh).\n\n3. Drag the rebate slider to set your rebate percentage (0% to 5%).\n\n4. Tap the Calculate &amp; Save button to see your total charges and final cost after rebate.\n\n5. Tap Records in the menu to view all saved bills.\n\n6. Tap any record in the list to view full details, edit, or delete it."
+                android:textColor="@color/colorText"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
